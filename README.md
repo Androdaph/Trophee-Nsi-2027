@@ -14,6 +14,7 @@ git clone [URL_du_github]
 URL en SSH si clé ssh sur github et pc, sinon html (html ne pourra pas push, il faudra se connecter avec `gh`)
 
 ## Modifier les fichiers que l'on veut
+Modifier les fichers de code, etc... puis suivre le reste des instructions
 
 ## Faire en sorte qu'on fichier soit suivit/suivre ses nouvelles modifications
 
